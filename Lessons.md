@@ -75,5 +75,5 @@ From group discussion: The sensors are not necessarily a node. Sometimes everyth
 These concepts are related because
 
 Architecture:
-
+![](architecture2.png)
 
