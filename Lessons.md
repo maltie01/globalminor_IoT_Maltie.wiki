@@ -72,7 +72,6 @@ From group discussion: The device to get to the cloud, a network term.
 'Is a sensor node deployed in the UWSN to perform some gathering of sensory information and able to communicate with other nodes in the network. This node can be accessed via Internet' Source: https://www.igi-global.com/dictionary/iot-underwater-wireless-sensor-network-monitoring/96523
 From group discussion: The sensors are not necessarily a node. Sometimes everything with an IP is a node. In our context is it about the devices which have a little bit of computer power that are in the edged. The things are connected to the node.
 
-These concepts are related because
 
 Architecture:
 ![](https://github.com/maltie01/globalminor_IoT_Maltie_Ignatio/blob/d14b3457445029098ae3c8893245e538505d8b50/architecture2.png)
