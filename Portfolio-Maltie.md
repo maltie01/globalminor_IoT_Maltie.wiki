@@ -5,7 +5,7 @@ A maker is a person that uses their abilities to create, whether it be mechanica
 There is a lot of things to know about IoT but main things that I keep in mind are sensors and that IoT is bigger than you think. More things are considered IoT than we think.
 I don’t really have big expectations. I just want to learn a lot about stuff I do not know yet and be able to contribute to the project in a way I am comfortable about. But maybe step out of my comfort zone sometimes.
 
-## Reflection lesson day 1
+## Reflection day 1
 First half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols and devices there are:
 Domains:
 •	smart buildings and living
@@ -60,3 +60,6 @@ Starting with the hardware today. I received the package from Johanna so that I 
 During the exercises I had a couple of problems, I wanted to see the number of lines because I could not follow the teacher that easily, I forgot to update the code and I got a weird output from that and I had some network problems. 
 The network problems were easily solved by making a hotspot on my laptop and put the sensor on the hotspot.
 Why is off = on and on = off? Hardware reasons, not our fault.
+
+## Reflection day 2
+Today we started with setting up a git repository and doing some research about architecture. This was kind of hard because I did not have a lot of time and I was on my own because Ignatio was fetching his hardware. I wrote some extra stuff when we discussed it in the group so the research got a little bit deeper than I already did. Then we started making stories
