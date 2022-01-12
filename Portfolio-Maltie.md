@@ -1,10 +1,11 @@
-First day introduction
+## First day introduction
 My name is Maltie-Carmelita Parsoe. I am 20 years old. I do not have a lot of programming experience. You can even say I do not have any experience. I did something with C++ and Php 4 years ago and c# has been a couple years ago too. I have some experience SQL and R. 
 I have done nothing with micro controllers and single board computers.
 A maker is a person that uses their abilities to create, whether it be mechanical, electrical, musical, visual or anything else. I like that it means that it does not matter which subject it is about. Because I am not very technical  I hope I can contribute in a different way.
 There is a lot of things to know about IoT but main things that I keep in mind are sensors and that IoT is bigger than you think. More things are considered IoT than we think.
 I don’t really have big expectations. I just want to learn a lot about stuff I do not know yet and be able to contribute to the project in a way I am comfortable about. But maybe step out of my comfort zone sometimes.
-Reflection lesson day 1
+
+## Reflection lesson day 1
 First half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols and devices there are:
 Domains:
 •	smart buildings and living
