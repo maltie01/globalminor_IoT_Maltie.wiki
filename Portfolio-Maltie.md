@@ -65,5 +65,11 @@ Why is off = on and on = off? Hardware reasons, not our fault.
 Today we started with setting up a git repository and doing some research about architecture. This was kind of hard because I did not have a lot of time and I was on my own because Ignatio was fetching his hardware. I wrote some extra stuff when we discussed it in the group so the research got a little bit deeper than I already did. Then we started making stories. I made a story about robberies in school with Fadi. This can be found here:
 https://github.com/maltie01/globalminor_IoT_Maltie_Ignatio/blob/f907c85297123adc2ad48373aa9547283614f1be/Story%20IoT.docx 
 We got some feedback that we should take more about the details of the device itself and maybe elaborate more on the personas. We have added this and got feedback that it now looks good. The tip we got was to add timestamps the next time.
-The second half of the day we are working on hardware again.
-Unfortunately we can not change settings in the laptops so we needed to wait for the IT desk.
+In the second half of the day we are working on hardware again.
+Unfortunately, we can not change settings in the laptops so we needed to wait for the IT desk.
+After this, we could set up Linux on the laptop. The tutorial was pretty easy but we did not get the result we wanted.
+In the end, it was the problem that dell shuts their wifi off if you put a cable in it.
+
+## Reflection day 3
+I have arrived in the Netherlands and this morning I received the hardware package from Fontys. Unfortunately, the ethernet ports didn't work at school so I left school and went home. I arrived around 11:00 at home and am now starting up my raspberry pi so I can work with it for the rest of the lessons.
+around 14:00 the pi was done setting up. Because I already set up a linux laptop it was quite easy for me but it still took a lot of time.
