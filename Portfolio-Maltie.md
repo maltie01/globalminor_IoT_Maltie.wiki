@@ -71,5 +71,4 @@ After this, we could set up Linux on the laptop. The tutorial was pretty easy bu
 In the end, it was the problem that dell shuts their wifi off if you put a cable in it.
 
 ## Reflection day 3
-I have arrived in the Netherlands and this morning I received the hardware package from Fontys. Unfortunately, the ethernet ports didn't work at school so I left school and went home. I arrived around 11:00 at home and am now starting up my raspberry pi so I can work with it for the rest of the lessons.
-around 14:00 the pi was done setting up. Because I already set up a linux laptop it was quite easy for me but it still took a lot of time.
+I have arrived in the Netherlands and this morning I received the hardware package from Fontys. Unfortunately, the ethernet ports didn't work at school so I left school and went home. I arrived around 11:00 at home and am now starting up my raspberry pi so I can work with it for the rest of the lessons. I had some problem with my screen not seeing the HDMI but after getting another screen it was fine. Around 14:00 the pi was done setting up. Because I already set up a linux laptop it was quite easy for me but it still took a lot of time. At the end I am doing an extension on the hello server exercise.
