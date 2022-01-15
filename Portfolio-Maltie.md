@@ -1,12 +1,12 @@
-## First day introduction
-My name is Maltie-Carmelita Parsoe. I am 20 years old. I do not have a lot of programming experience. You can even say I do not have any experience. I did something with C++ and Php 4 years ago and c# has been a couple years ago too. I have some experience SQL and R. 
-I have done nothing with micro controllers and single board computers.
-A maker is a person that uses their abilities to create, whether it be mechanical, electrical, musical, visual or anything else. I like that it means that it does not matter which subject it is about. Because I am not very technical  I hope I can contribute in a different way.
-There is a lot of things to know about IoT but main things that I keep in mind are sensors and that IoT is bigger than you think. More things are considered IoT than we think.
+## First-day introduction
+My name is Maltie-Carmelita Parsoe. I am 20 years old. I do not have a lot of programming experience. You can even say I do not have any experience. I did something with C++ and Php 4 years ago and c# has been a couple of years ago too. I have some experience with SQL and R. 
+I have done nothing with microcontrollers and single board computers.
+A maker is a person that uses their abilities to create, whether it be mechanical, electrical, musical, visual, or anything else. I like that it means that it does not matter which subject it is about. Because I am not very technical  I hope I can contribute in a different way.
+There is a lot of things to know about IoT but the main things that I keep in mind are sensors and that IoT is bigger than you think. More things are considered IoT than we think.
 I don’t really have big expectations. I just want to learn a lot about stuff I do not know yet and be able to contribute to the project in a way I am comfortable about. But maybe step out of my comfort zone sometimes.
 
 ## Reflection day 1
-First half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols and devices there are:
+The first half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols, and devices there are:
 Domains:
 •	smart buildings and living
 •	smart healthcare
@@ -37,7 +37,7 @@ Devices:
 
 We also watched some videos. The answers to the questions that were about these videos are written below:
 Like a Bosch video:
-I see some problems with that it may be unnecessary to have some smart things in the video. I also see that there are a lot of opportunities for danger. A self driving car is proven to not fully deserve the trust. An oven you can turn on when you are not at home is a fire hazard. Etc.
+I see some problems with that it may be unnecessary to have some smart things in the video. I also see that there are a lot of opportunities for danger. A self-driving car is proven to not fully deserve trust. An oven you can turn on when you are not at home is a fire hazard. Etc.
 
 Second video:
 We try to smartify everything, we put IoT in everything.
@@ -52,23 +52,23 @@ It has power regulation itself.
 It is very affordable.
 
 What is personally inspiring for you?
-A very small device that can do amazing things for it sizes. Size does not matter apparently!
+A very small device that can do amazing things for its size. Size does not matter apparently!
 
 What is the connection to coffee?
 ESP stands for Espresso.
-Starting with the hardware today. I received the package from Johanna so that I can work on my own in my room. I downloaded the CH340 driver and Arduino and installed the esp8266 package on it. The problem I had was that my Arduino is in Dutch and that the tutorials are in English. But after figuring some words out it was fine. I have Arduino now in English so I can search things more easy on the internet.
+Starting with the hardware today. I received the package from Johanna so that I can work on my own in my room. I downloaded the CH340 driver and Arduino and installed the esp8266 package on it. The problem I had was that my Arduino is in Dutch and that the tutorials are in English. But after figuring some words out it was fine. I have Arduino now in English so I can search for things more easily on the internet.
 During the exercises I had a couple of problems, I wanted to see the number of lines because I could not follow the teacher that easily, I forgot to update the code and I got a weird output from that and I had some network problems. 
-The network problems were easily solved by making a hotspot on my laptop and put the sensor on the hotspot.
+The network problems were easily solved by making a hotspot on my laptop and putting the sensor on the hotspot.
 Why is off = on and on = off? Hardware reasons, not our fault.
 
 ## Reflection day 2
 Today we started with setting up a git repository and doing some research about architecture. This was kind of hard because I did not have a lot of time and I was on my own because Ignatio was fetching his hardware. I wrote some extra stuff when we discussed it in the group so the research got a little bit deeper than I already did. Then we started making stories. I made a story about robberies in school with Fadi. This can be found here:
 https://github.com/maltie01/globalminor_IoT_Maltie_Ignatio/blob/f907c85297123adc2ad48373aa9547283614f1be/Story%20IoT.docx 
 We got some feedback that we should take more about the details of the device itself and maybe elaborate more on the personas. We have added this and got feedback that it now looks good. The tip we got was to add timestamps the next time.
-In the second half of the day we are working on hardware again.
+In the second half of the day, we are working on hardware again.
 Unfortunately, we can not change settings in the laptops so we needed to wait for the IT desk.
 After this, we could set up Linux on the laptop. The tutorial was pretty easy but we did not get the result we wanted.
 In the end, it was the problem that dell shuts their wifi off if you put a cable in it.
 
 ## Reflection day 3
-I have arrived in the Netherlands and this morning I received the hardware package from Fontys. Unfortunately, the ethernet ports didn't work at school so I left school and went home. I arrived around 11:00 at home and am now starting up my raspberry pi so I can work with it for the rest of the lessons. I had some problem with my screen not seeing the HDMI but after getting another screen it was fine. Around 14:00 the pi was done setting up. Because I already set up a linux laptop it was quite easy for me but it still took a lot of time. At the end I am doing an extension on the hello server exercise.
+I have arrived in the Netherlands and this morning I received the hardware package from Fontys. Unfortunately, the ethernet ports didn't work at school so I left school and went home. I arrived around 11:00 at home and am now starting up my raspberry pi so I can work with it for the rest of the lessons. I had some problem with my screen not seeing the HDMI but after getting another screen it was fine. Around 14:00 the pi was done setting up. Because I already set up a Linux laptop it was quite easy for me but it still took a lot of time. In the end, I am doing an extension on the hello server exercise. While trying to do this exercise it came to my attention that the old exercises were not working for me. The USB ports recognize a USB being in there but they do not recognize the sensors. I could not select a sensor in Arduino. After trying for 2,5 hours I gave up and promised myself I will look further into it this weekend.
