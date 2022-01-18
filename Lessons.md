@@ -74,5 +74,6 @@ From group discussion: The sensors are not necessarily a node. Sometimes everyth
 
 
 Architecture:
+
 ![](https://github.com/maltie01/globalminor_IoT_Maltie_Ignatio/blob/d14b3457445029098ae3c8893245e538505d8b50/architecture2.png)
 
