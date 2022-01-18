@@ -76,4 +76,7 @@ I have arrived in the Netherlands and this morning I received the hardware packa
 ## Reflection day 4
 Today I did not feel very well so I stayed a bit in bed and joined the group again at 11:00. Unfortunately, I still did not fix the problems I had. I tried to ssh into the pi but that did not work. I tried to ping to the pi but that also did not work. When I reconnected the pi to the tv again it has wifi again. Pinging and sshi into the pi works now. I can also VNC into the pi now. I got a small tutorial about node-red to catch up with the rest and I installed arduino on the pi now which should make my old exercises work. After trying a while about where I should put the esp and where I should put the code I have put both on the pi. It looked like it would not work but just as I wanted to unplug it, it blinked!
 
-I could finally work with the group again and we worked on the tasks for today.
+I could finally work with the group again and we worked on the tasks for today. I had some trouble with the difficulty of the exercise so I did the exercises in my own way and with a bit of help from the teacher. We also called it shortcuts. I finished every one of the exercises except the last one. That one I need to make tomorrow.
+
+## Reflection day 4.5
+Today I want to catch up. I am gonna work on the exercise from Friday with Stijn and make the third exercise from yesterday.
