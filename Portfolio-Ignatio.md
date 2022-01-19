@@ -1,1 +1,0 @@
-Here you can put what you already have then we can make one portfolio together
