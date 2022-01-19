@@ -1,6 +1,6 @@
 # Lesson 1
 ## Exercise 1
-An exercise was to find out what kind of domains, protocols and devices there are: 
+An exercise was to find out what kind of domains, protocols, and devices there are: 
 Domains: • smart buildings and living • smart healthcare • smart environment • smart city • smart energy • smart transport and mobility • smart manufacturing and retail • smart agriculture.
 
 Protocols: • Message Queuing Telemetry Transport (MQTT) • ZigBee. • Bluetooth. • Extensible Messaging and Presence Protocol (XMPP) • Data-Distribution Service (DDS) • Advanced Message Queuing Protocol (AMQP) • Lightweight M2M (LwM2M) • HTTP
@@ -8,13 +8,13 @@ Protocols: • Message Queuing Telemetry Transport (MQTT) • ZigBee. • Blueto
 Devices: • “Smart” Home Devices. • Industrial Sensors. • Smart Automobiles. • Smart Cameras. • Manufacturing Robots. • Healthcare/Fitness Devices.
 
 ## Videos
-Like a Bosch video: I see some problems with that it may be unnecessary to have some smart things in the video. I also see that there are a lot of opportunities for danger. A self driving car is proven to not fully deserve the trust. An oven you can turn on when you are not at home is a fire hazard. Etc.
+Like a Bosch video: I see some problems with that it may be unnecessary to have some smart things in the video. I also see that there are a lot of opportunities for danger. A self-driving car is proven to not fully deserve trust. An oven you can turn on when you are not at home is a fire hazard. Etc.
 
-Second video: We try to smartify everything, we put IoT in everything. Security in IoT easy?
+The second video: We try to smartify everything, we put IoT in everything. Security in IoT easy?
 
 Third video: Why esp8266? Programmability and price. You can use a lot of different programming styles for it. You can also add a lot to it if you want. Like buttons. It has power regulation itself. It is very affordable.
 
-What is personally inspiring for you? A very small device that can do amazing things for it sizes. Size does not matter apparently!
+What is personally inspiring for you? A very small device that can do amazing things for its size. Size does not matter apparently!
 
 What is the connection to coffee? ESP stands for Espresso. 
 
@@ -58,7 +58,7 @@ From group discussion: A sensor is in the edge or fog
 
 - Swarm
 'The Swarm network is a store-and-forward system, and the satellites can store 4000 messages. Satellites transmit the customer messages to Swarm ground stations. As there is usually a station in view, messages can be sent promptly.' Source: https://swarm.space/our-technology/
-From group discussion: It has something to do with AI. The thing we found is a company called swarm. Swarm is about mesh networking. Swarm has a bit more independence. Devices connected to each other.
+From group discussion: It has something to do with AI. The thing we found is a company called swarm. Swarm is about mesh networking. Swarm has a bit more independence. Devices connected.
 
 - Things
 'A thing, in the context of the Internet of things (IoT), is an entity or physical object that has a unique identifier, an embedded system and the ability to transfer data over a network.' Source: https://internetofthingsagenda.techtarget.com/definition/thing-in-the-Internet-of-Things
@@ -70,10 +70,81 @@ From group discussion: The device to get to the cloud, a network term.
 
 - Nodes
 'Is a sensor node deployed in the UWSN to perform some gathering of sensory information and able to communicate with other nodes in the network. This node can be accessed via Internet' Source: https://www.igi-global.com/dictionary/iot-underwater-wireless-sensor-network-monitoring/96523
-From group discussion: The sensors are not necessarily a node. Sometimes everything with an IP is a node. In our context is it about the devices which have a little bit of computer power that are in the edged. The things are connected to the node.
+From group discussion: The sensors are not necessarily a node. Sometimes everything with an IP is a node. In our context is it about the devices which have a little bit of computer power that is in the edged. The things are connected to the node.
 
 
 Architecture:
 
 ![](https://github.com/maltie01/globalminor_IoT_Maltie_Ignatio/blob/d14b3457445029098ae3c8893245e538505d8b50/architecture2.png)
 
+# Lesson 5
+## Exercise 1
+### Exercise description
+
+What are the key challenges of IoT and why?
+What is/are the generic solution(s) for it?
+Two examples of used patterns.
+[optional: Definition/relation of cloud, edge, fog.]
+[optional: Two advantages of edge/fog computing.]
+What are the different categories of the presented frameworks?
+What are the main features of each category?
+Four or more examples of applications.
+Four or more examples of available tools.
+Three common features
+Target audience
+Advantages and disadvantages
+
+
+### Exercise results
+What are the key challenges of IoT and why?
+-Integration
+-Devices need to communicate to have added value.
+-Expensive
+-Bad connection
+-Not reliable connection
+
+What is/are the generic solution(s) for it?
+-MQTT
+-CoaP
+-OPC US
+-They have different abstraction levels and there is not a single standard
+
+Two examples of used patterns.
+-Enterprise integration patterns
+-Filtering
+
+What are the different categories of the presented frameworks?
+- data pipelines
+- stream processing
+- process engine
+
+What are the main features of each category?
+-Taking data from a to b
+-You correlate and aggregate while the data is still in motion
+-To integrate and wire together different hardware devices, sensors, APIs, and online services. 
+
+Four or more examples of applications.
+- Nifi (data pipelines)
+- Cask Hydrator (data pipelines)
+- IBM (stream processing)
+- Sqlstream (stream processing)
+- Node-red (process engine)
+
+Four or more examples of available tools.
+- This question was not formulated correctly I think.
+
+Three common features
+-open-source frameworks
+-connectivity with IoT device
+-web UI
+-deployable at the edge
+-extendable sdk's/apis
+
+Target audience
+- for developers, integration specialists, and citizen integrators
+
+Advantages and disadvantages
+- Kura: Focus on coding instead of a visual designer. You need to use Camel to compare it with node-red. Not really easy to set up and get started. 
+- Camel: you can connect to many different technologies and endpoints
+- Node-red: interconnecting APIs and IoT devices. Great visual designer. Great for developing in the web UI. Easy integration because of JSON string. No binaries in the end to share is a disadvantage.
+-Flogo: Young framework. Similar to node-red. Light white edge application. 
