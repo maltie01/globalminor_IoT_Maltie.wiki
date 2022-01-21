@@ -148,3 +148,52 @@ Advantages and disadvantages
 - Camel: you can connect to many different technologies and endpoints
 - Node-red: interconnecting APIs and IoT devices. Great visual designer. Great for developing in the web UI. Easy integration because of JSON string. No binaries in the end to share is a disadvantage.
 -Flogo: Young framework. Similar to node-red. Light white edge application. 
+
+# Lesson 6
+## Exercise 1
+### Exercise description
+- What will be issued scaling (system size, number of systems,
+management)?
+- How can we do testing?
+- What would you like to see for scaling up? (What is not so great
+currently?)
+- What role will play
+- Simulator(-component)s?
+- MQTT
+- Stories?
+- Think and write down 10 minutes > portfolio
+- Open discussion
+
+### Exercise results
+I was busy setting the pi up again because there is a change my work environment now so I payed lots of attention during the discussion instead of doing it by myself. I did not catch all the answers, unfortunately.
+
+What will be issues scaling (system size, number of systems,
+management)?
+- If the IP changes, and you have a lot of different devices you need to change all of them.
+- Need for USB ports.
+- Seeing the whole status of all the devices
+- Remote deployment
+- Security/Privacy
+
+How can we do testing?
+- Filtering patterns
+- Unit testing
+- Testing the components?
+
+What would you like to see for scaling up? (What is not so great
+currently?)
+- I need to change the IP address several times.
+- User interfaces
+
+What role will play
+   -Simulator(-component)s?
+Testing
+   -MQTT
+We don't have to worry about other things and the MQTT is a little less heavy than HTTP. Well-tested etc. 
+   -Stories?
+Base for testing
+
+
+Think and write down 10 minutes > portfolio
+
+Open discussion
