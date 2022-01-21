@@ -197,3 +197,13 @@ Base for testing
 Think and write down 10 minutes > portfolio
 
 Open discussion
+
+## Exercise 2
+### Exercise description
+Write down features you would like to see in an IoT framework.
+
+### Exercise results
+Write down features you would like to see in an IoT framework.
+- User interfaces
+- Mass deployment
+- An easier way of putting the devices on electricity. Now I need a lot of USB ports. Maybe working on a battery.
