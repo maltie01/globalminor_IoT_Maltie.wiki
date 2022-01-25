@@ -89,3 +89,6 @@ I needed to change the IP addresses on the pi again because I switched homes. My
 
 ## Reflection day 7
 Today my problem finally got solved. It was an easy fix which makes me think that I should look better next time. Then we started with the exercises of today. I worked on the RFID one. This one was sometimes a bit challenging but I could still manage to do it so that was nice. I had problems like MQTT fails in the consoles and node-red not giving any debugs but after switching to a different energy source it worked again. After the break, we should have made an extension on the RFID one but after wiring the led up I got lost and class was almost over. Because Tom already succeeded I decided to move back to exercise 8 from this morning. I am trying to finish this one today.
+
+## Reflection day 8
+Today I went to school because then I get some extra help from the teachers. I have set up a router with 2.4ghz wifi and this works. The LED exercise also worked quite well. I was able to trouble shoot a bit myself so I did not have too much trouble doing it. Now I am waiting for Tom to come so we can make a scenario, ph sensor and maybe implement it in our app.
