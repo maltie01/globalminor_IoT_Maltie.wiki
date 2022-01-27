@@ -211,5 +211,6 @@ Write down features you would like to see in an IoT framework.
 # Lessons day 4-5-6-7-8
 ## Tasksheet/Lab exercises
 
-For the exercises with the ESP's I would like to refer you to this document: 
+For the exercises with the ESP's I would like to refer you to this document: https://github.com/maltie01/globalminor_IoT_Maltie/blob/363dc725fc37458c8c0553bd6c2577b58e890907/Exercises_tasksheet.docx
+
 Because I also worked with Tom on the exercises I want to refer you also to his portfolio: 
