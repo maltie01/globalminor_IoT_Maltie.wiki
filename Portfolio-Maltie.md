@@ -6,36 +6,7 @@ There is a lot of things to know about IoT but the main things that I keep in mi
 I don’t really have big expectations. I just want to learn a lot about stuff I do not know yet and be able to contribute to the project in a way I am comfortable about. But maybe step out of my comfort zone sometimes.
 
 ## Reflection day 1
-The first half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols, and devices there are:
-Domains:
-•	smart buildings and living
-•	smart healthcare
-•	smart environment
-•	smart city
-•	smart energy
-•	smart transport and mobility
-•	smart manufacturing and retail
-•	smart agriculture.
-
-Protocols:
-•	Message Queuing Telemetry Transport (MQTT)
-•	ZigBee.
-•	Bluetooth.
-•	Extensible Messaging and Presence Protocol (XMPP)
-•	Data-Distribution Service (DDS)
-•	Advanced Message Queuing Protocol (AMQP)
-•	Lightweight M2M (LwM2M)
-•	HTTP
-
-Devices:
-•	“Smart” Home Devices.
-•	Industrial Sensors.
-•	Smart Automobiles.
-•	Smart Cameras.
-•	Manufacturing Robots.
-•	Healthcare/Fitness Devices.
-
-We also watched some videos. The answers to the questions that were about these videos are written below:
+The first half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols, and devices there are. We also watched some videos. The answers to the questions that were about these videos are written below:
 Like a Bosch video:
 I see some problems with that it may be unnecessary to have some smart things in the video. I also see that there are a lot of opportunities for danger. A self-driving car is proven to not fully deserve trust. An oven you can turn on when you are not at home is a fire hazard. Etc.
 
