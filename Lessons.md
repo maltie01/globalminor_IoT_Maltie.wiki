@@ -208,7 +208,7 @@ Write down features you would like to see in an IoT framework.
 - Mass deployment
 - An easier way of putting the devices on electricity. Now I need a lot of USB ports. Maybe working on a battery.
 
-#Lessons day 4-5-6-7-8
+# Lessons day 4-5-6-7-8
 ## Tasksheet/Lab exercises
 
 For the exercises with the ESP's I would like to refer you to this document: 
