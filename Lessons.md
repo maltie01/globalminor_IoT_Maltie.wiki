@@ -213,4 +213,4 @@ Write down features you would like to see in an IoT framework.
 
 For the exercises with the ESP's I would like to refer you to this document: https://github.com/maltie01/globalminor_IoT_Maltie/blob/363dc725fc37458c8c0553bd6c2577b58e890907/Exercises_tasksheet.docx
 
-Because I also worked with Tom on the exercises I want to refer you also to his portfolio: 
+Because I also worked with Tom on the exercises I want to refer you also to his portfolio: https://github.com/Tom284/portfolio-minor-iot 
