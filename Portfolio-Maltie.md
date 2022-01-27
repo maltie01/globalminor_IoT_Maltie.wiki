@@ -6,31 +6,12 @@ There is a lot of things to know about IoT but the main things that I keep in mi
 I don’t really have big expectations. I just want to learn a lot about stuff I do not know yet and be able to contribute to the project in a way I am comfortable about. But maybe step out of my comfort zone sometimes.
 
 ## Reflection day 1
-The first half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols, and devices there are. We also watched some videos. The answers to the questions that were about these videos are written below:
-Like a Bosch video:
-I see some problems with that it may be unnecessary to have some smart things in the video. I also see that there are a lot of opportunities for danger. A self-driving car is proven to not fully deserve trust. An oven you can turn on when you are not at home is a fire hazard. Etc.
+The first half of the day we had a long lecture with some exercises in between. An exercise was to find out what kind of domains, protocols, and devices there are. We also watched some videos. The answers to these exercises are written in 'lesson 1'.
 
-Second video:
-We try to smartify everything, we put IoT in everything.
-Security in IoT easy?
-
-Third video:
-Why esp8266? 
-Programmability and price.
-You can use a lot of different programming styles for it.
-You can also add a lot to it if you want. Like buttons.
-It has power regulation itself.
-It is very affordable.
-
-What is personally inspiring for you?
-A very small device that can do amazing things for its size. Size does not matter apparently!
-
-What is the connection to coffee?
-ESP stands for Espresso.
 Starting with the hardware today. I received the package from Johanna so that I can work on my own in my room. I downloaded the CH340 driver and Arduino and installed the esp8266 package on it. The problem I had was that my Arduino is in Dutch and that the tutorials are in English. But after figuring some words out it was fine. I have Arduino now in English so I can search for things more easily on the internet.
 During the exercises I had a couple of problems, I wanted to see the number of lines because I could not follow the teacher that easily, I forgot to update the code and I got a weird output from that and I had some network problems. 
 The network problems were easily solved by making a hotspot on my laptop and putting the sensor on the hotspot.
-Why is off = on and on = off? Hardware reasons, not our fault.
+Why is off = on and on = off? Hardware reasons are not our fault.
 
 ## Reflection day 2
 Today we started with setting up a git repository and doing some research about architecture. This was kind of hard because I did not have a lot of time and I was on my own because Ignatio was fetching his hardware. I wrote some extra stuff when we discussed it in the group so the research got a little bit deeper than I already did. Then we started making stories. I made a story about robberies in school with Fadi. This can be found here:
